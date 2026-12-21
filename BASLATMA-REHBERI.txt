@@ -1,0 +1,30 @@
+KISI YONETIM SISTEMI - TEK TIK CALISTIRMA
+
+1. GitHub deposunu indirin. APK bu depoda hazir olarak bulunmaz. mobile_app klasorunde flutter pub get ve flutter build apk --release komutlarini calistirin. Olusan mobile_app/build/app/outputs/flutter-apk/app-release.apk dosyasini proje kokunde apk/kisi-rehberi.apk olarak kopyalayin. KisiYonetimSistemi klasoru icinde su dosyalar olmali:
+   backend_api\PersonsApi.csproj
+   apk\kisi-rehberi.apk
+   Baslat_KisiYonetim_DUZELTILMIS.bat
+
+2. Bilgisayarda .NET 10 SDK ve Android Studio (SDK + emulator) kurulu olmali.
+   Android Studio Device Manager icinde bir Pixel 8 sanal cihazi tanimli olmali.
+
+3. Baslat_KisiYonetim_DUZELTILMIS.bat dosyasina cift tiklayin.
+   - API calismiyorsa dotnet run ile acar.
+   - Calisan emulatoru bulur veya mevcut sanal cihazi baslatmayi dener.
+   - Hazir APK'yi emulatora kurar ve acar.
+
+4. API testi: http://localhost:5000/api/persons
+
+5. Sunum bitene dek 'KYS - Backend API' penceresini kapatmayin.
+   Veriler backend_api\persons.db icinde tutulur.
+
+GUVENLIK NOTU:
+- Dosya yonetici hakki istemez; Defender, SmartScreen veya guvenlik duvarini kapatmaz.
+- Windows'ta indirdiginiz herhangi bir BAT dosyasi guvenlik uyarisina takilabilir;
+  bunun olmayacagi garanti edilemez. Bilinmeyen bir uyari icin guvenligi zorlamayin.
+- BAT dosyasini Not Defteri'nde acip ne yaptigini okuyabilirsiniz.
+- APK kaynak koddan olusturulur; paket kaynagini guvendiginizden emin olun.
+- Bu baslatici yalnizca Android emulotoru icindir, fiziksel telefon icin degildir.
+
+KAYNAK:
+Kaynak kod yuklenen proje arsivinden alinmistir. Bu rehber GitHub deposuna uyarlanmistir.

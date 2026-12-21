@@ -1,0 +1,22 @@
+# .NET derleme çıktıları
+backend_api/bin/
+backend_api/obj/
+*.user
+.vs/
+
+# SQLite veritabanı (API ilk çalıştığında yeniden oluşturulur)
+backend_api/persons.db*
+
+# Kişisel çalışma notları
+notlar/
+
+# Editörler / işletim sistemi
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Local database backups and compiled APKs
+backend_api/*.db*
+*.yedek
+apk/

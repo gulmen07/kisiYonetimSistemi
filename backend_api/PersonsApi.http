@@ -1,0 +1,41 @@
+# Visual Studio / VS Code (REST Client) ile API'yi denemek için örnek istekler.
+# Her isteğin üstündeki "Send Request" bağlantısına tıklayın.
+
+@host = http://localhost:5000
+
+### Tüm kişiler
+GET {{host}}/api/persons
+
+### Tek kişi
+GET {{host}}/api/persons/1
+
+### Yeni kişi
+POST {{host}}/api/persons
+Content-Type: application/json
+
+{
+  "fullName": "Deniz Aydın",
+  "department": "Lojistik",
+  "photoUrl": "https://randomuser.me/api/portraits/women/12.jpg",
+  "birthPlace": "Mersin",
+  "birthDate": "1997-05-21",
+  "email": "deniz.aydin@sirket.com",
+  "phone": "+905557778899"
+}
+
+### Güncelle
+PUT {{host}}/api/persons/1
+Content-Type: application/json
+
+{
+  "fullName": "Ahmet Yılmaz",
+  "department": "Proje Yönetimi",
+  "photoUrl": "https://randomuser.me/api/portraits/men/32.jpg",
+  "birthPlace": "Adana",
+  "birthDate": "1994-04-12",
+  "email": "ahmet.yilmaz@sirket.com",
+  "phone": "+905550123456"
+}
+
+### Sil
+DELETE {{host}}/api/persons/1
